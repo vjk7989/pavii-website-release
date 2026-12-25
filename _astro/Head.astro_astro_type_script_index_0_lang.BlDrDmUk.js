@@ -1,0 +1,1 @@
+import{_ as i}from"./preload-helper.CVfkMyKi.js";const e=async()=>{await i(()=>import("./lenisSmoothScroll.B6UNMEia.js"),[])};"requestIdleCallback"in window?requestIdleCallback(()=>{e()},{timeout:1e3}):setTimeout(()=>{e()},100);

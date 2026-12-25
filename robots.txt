@@ -1,0 +1,14 @@
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: CCBot
+User-agent: Yandex
+User-agent: archive.org_bot
+User-agent: *
+Disallow:
+Allow: /
+
+Sitemap: https://www.pavii.tech/sitemap-index.xml

@@ -1,0 +1,75 @@
+# PAVii.AI
+
+> PAVii.AI is a blockchain-based agentic security, LLM security and agentic observability platform. Pavii checks every AI agent call and records it on Hyper 0X, where nobody can secretly change it.
+
+- What it is: Pavii, a blockchain-based agentic security, LLM security and agentic observability platform by Buckleson.
+- How it works: one gateway for every AI agent and model. Six security gates (injection, privacy, supply chain, budget, egress, output) check every call. Important rules live as smart contracts on Hyper 0X, so they still apply when a model context fills up. Every action gets a hash-chained receipt that nobody can secretly change.
+- Privacy: a privacy gate removes personal data and secrets before a model sees them, and zero-knowledge proof designs let AI companies learn from usage without seeing personal data.
+- Teams: a shared company brain (graph memory) with access checked on the blockchain, so an agent cannot read knowledge above its user access.
+- Deployment: use Pavii, deploy your own chain inside your organization, or connect existing platforms, with no change to your business logic.
+- Numbers: Agents used 30 to 60 percent fewer tokens on one measured Claude Code task.
+
+## Products
+
+- [Agentic Security](https://www.pavii.tech/products/security/): blockchain security and observability for AI agents and LLMs.
+- [Dev Tools](https://www.pavii.tech/products/dev-tools/): a desktop app for running coding agents (Claude Code, Codex, OpenCode, Gemini CLI) in tabs and panes, in beta.
+- [Agentic Experience (AX)](https://www.pavii.tech/products/ax/): make applications accessible to AI agents through MCP and A2A.
+- [Super Assistant](https://www.pavii.tech/products/super-assistant/): a desktop super-agent for daily work.
+- [Compute](https://www.pavii.tech/products/compute/): context engine and inference with model routing.
+
+## Agentic security FAQ
+
+- [Agentic security FAQ](https://www.pavii.tech/agentic-security-faq/): Clear answers to the hard questions about blockchain, AI agents and data security.
+  - Do AI agents need a blockchain, or is a log enough?
+  - How do you stop an AI agent from reading data above the access of the user?
+  - How do you make an AI agent follow rules after its context fills up?
+  - Can an AI company learn from my data without seeing it?
+  - How do you prove to an auditor what your AI agent did?
+  - Can an AI agent tamper with its own audit log?
+  - What should a receipt for an AI agent action contain?
+  - Can blockchain stop prompt injection?
+  - How do you revoke the access of an AI agent everywhere at once?
+  - How do you check an MCP tool call before it runs?
+  - How do you share a company knowledge graph with AI agents without leaking data between teams?
+  - How do you prove which model produced an answer?
+  - How do AI agents pay for things safely?
+  - How do you verify what an agent can spend for someone?
+  - How do AI agents from different companies trust each other?
+
+## Articles
+
+- [What Attacks Hit AI Agents Today? The 2026 Threat Map](https://www.pavii.tech/blog/ai-agent-attacks-2026/): AI agent attacks in 2026: hidden instructions, tool and MCP abuse, data leaks, poisoned memory, supply-chain servers, cost loops and agent-to-agent tricks.
+- [How Do You Make an AI Agent Keep Rules When Context Fills?](https://www.pavii.tech/blog/ai-agent-rules-context-window/): AI agents keep rules after the context window fills when hard rules live outside the model. Smart contracts check every tool call the agent makes.
+- [Can an AI Company Learn From Your Data Without Seeing It?](https://www.pavii.tech/blog/ai-learn-without-personal-data/): Yes, partly. Privacy gates, aggregation and zero-knowledge proofs let an AI company learn from usage without seeing the personal data of a user.
+- [How Is Blockchain Used to Secure AI Agents?](https://www.pavii.tech/blog/blockchain-for-ai-security/): Blockchain for AI security: tamper-evident receipts, smart-contract rules, on-chain access control for shared memory, agent identity and zero-knowledge proofs.
+- [Do AI Agents Need a Blockchain, or Is a Log Enough?](https://www.pavii.tech/blog/do-ai-agents-need-blockchain/): A signed hash-chained log is enough when one team runs and checks its own AI agents. You need a blockchain anchor when other parties must verify the log.
+- [How Do You Stop Attacks on AI Agents? A Playbook](https://www.pavii.tech/blog/how-to-prevent-ai-agent-attacks/): How to prevent AI agent attacks: least privilege, untrusted text as data, gates before tool calls, privacy filters, pinned hashes, budgets and a kill switch.
+- [How Do You Make LLM Inference Faster and Cheaper?](https://www.pavii.tech/blog/inference-engineering-fpga-llm/): Inference engineering for LLMs: model routing, small fine-tuned models, quantization, batching, caching, NPU and edge chips, and FPGA inference with trade-offs.
+- [How Do You Prove to an Auditor What Your AI Agent Did?](https://www.pavii.tech/blog/prove-what-ai-agent-did/): Prove what an AI agent did with signed, hash-chained receipts. A gateway outside the agent writes them and anchors them on a blockchain for the auditor.
+- [How Do You Stop an AI Agent Reading Above Your Access?](https://www.pavii.tech/blog/stop-ai-agent-privilege-escalation/): Stop AI agent privilege escalation: make the agent use the access of the user, and check access on every read from the shared company brain.
+- [What Is x402 and How Do AI Agents Pay for Things?](https://www.pavii.tech/blog/x402-agentic-payments/): x402 uses HTTP 402 Payment Required so an AI agent can pay for an API call in stablecoins and retry. Learn how agentic payments work and how to keep them safe.
+- [Prompt Injection Explained: How Attackers Hijack AI Agents and How to Stop Them](https://www.pavii.tech/blog/post-10/): Prompt injection is the top security risk for AI agents with tool access. Learn how injection attacks work, real-world examples, and layered defenses that actually help.
+- [Running Multiple AI Agents in Parallel: A Practical Guide for Desktop Workflows](https://www.pavii.tech/blog/post-9/): Parallel AI agents can research, code, and execute tasks simultaneously on your desktop. Learn when parallelism helps, when it hurts, and how to orchestrate it.
+- [MCP Explained: The Protocol Connecting AI Agents to Your Tools and Data](https://www.pavii.tech/blog/post-8/): Model Context Protocol (MCP) lets AI agents connect to databases, SaaS tools, and files through a standard interface. Learn how MCP works and how to use it safely.
+- [Model-Agnostic AI: Why Locking Into One LLM Provider Is a Business Risk](https://www.pavii.tech/blog/post-7/): Model-agnostic AI lets you swap LLM providers without rebuilding your product. Learn the risks of provider lock-in and how to design systems that stay flexible.
+- [Local-First AI Assistants: Why Running AI on Your Own Machine Is Winning](https://www.pavii.tech/blog/post-6/): Learn what local-first AI means, how it compares to cloud-only AI assistants, and why businesses are choosing desktop AI that keeps data on their own machines.
+- [Agentic Security: How to Protect AI Agents, Tools, and Business Workflows](https://www.pavii.tech/blog/post-5/): Agentic security helps companies protect AI agents, MCP tools, business data, permissions, and automated workflows as AI systems begin taking real action.
+- [AI Inference Explained: How Smart Model Routing Improves Speed, Cost, and Accuracy](https://www.pavii.tech/blog/post-1/): Learn what AI inference is, why model routing matters, and how PAVii.AI helps companies run faster, more accurate AI systems with lower compute waste.
+- [What Is Agentic Experience and How Can It Help Your Company?](https://www.pavii.tech/blog/post-4/): Agentic experience helps AI understand your application, call tools, complete workflows, and give customers better results through MCP and AI-ready interfaces.
+- [What Is an AI Harness? A Practical Guide for Testing, Evaluating, and Shipping AI Systems](https://www.pavii.tech/blog/post-2/): An AI harness connects models, prompts, tests, tools, and evaluations so teams can build reliable AI agents and applications before they reach production.
+- [Architecture of LLM Systems: Context, Retrieval, Agents, and Inference Layers](https://www.pavii.tech/blog/post-3/): Understand the architecture of LLM applications, including context engines, retrieval, tool use, agents, inference routing, and deployment patterns for business AI.
+
+## More
+
+- [About](https://www.pavii.tech/about/)
+- [Services](https://www.pavii.tech/services/)
+- [Dev Tools docs](https://www.pavii.tech/products/dev-tools/docs/)
+- [Buckleson](https://buckleson.com/): the company behind Pavii and the Hyper 0X blockchain.
+- Book a call: https://cal.com/buckleson-group/30min
+
+## Business details
+
+- Name: PAVii.AI
+- Email: [info@pavii.tech](mailto:info@pavii.tech)
+- Locations: Hyderabad, Telangana, India and Bangalore, Karnataka, India
+- Website: [https://www.pavii.tech](https://www.pavii.tech)

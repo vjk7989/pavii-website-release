@@ -1,0 +1,1 @@
+import{_ as i}from"./preload-helper.CVfkMyKi.js";const e=async()=>{await i(()=>import("./index.6zmYhbzF.js"),[]),window.HSStaticMethods?.autoInit?.()},t=()=>{"requestIdleCallback"in window?requestIdleCallback(()=>{e()},{timeout:1e3}):setTimeout(()=>{e()},100)};document.readyState==="loading"?document.addEventListener("DOMContentLoaded",t,{once:!0}):t();
