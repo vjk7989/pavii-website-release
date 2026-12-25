@@ -64,6 +64,7 @@
 - [About](https://www.pavii.tech/about/)
 - [Services](https://www.pavii.tech/services/)
 - [Dev Tools docs](https://www.pavii.tech/products/dev-tools/docs/)
+- [Full text](https://www.pavii.tech/llms-full.txt): the text of the product pages, docs, FAQs, articles and insights.
 - [Buckleson](https://buckleson.com/): the company behind Pavii and the Hyper 0X blockchain.
 - Book a call: https://cal.com/buckleson-group/30min
 
