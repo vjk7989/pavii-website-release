@@ -1612,6 +1612,145 @@ A: Vectors from different models are not comparable, so you embed your stored it
 
 ---
 
+## How Can an AI Agent Use Many MCP Tools Without Filling Its Context?
+
+URL: https://www.pavii.tech/blog/mcp-tools-as-files/
+
+Put the tools in a folder instead of in the prompt. The agent searches the folder, reads only the tools it needs and calls them like normal commands. For work with many steps, it sends one small program, and only the answer comes back. toolmount is our open-source tool that does this for MCP servers on Linux.
+
+## How did agents use MCP tools before?
+
+MCP, the Model Context Protocol, connects an AI agent to tools: your orders, your tickets, your files. In the usual setup the agent gets the description of every tool before it does any work. When it calls a tool, the whole result goes into its context, the text it reads for each step.
+
+That is fine with five tools. With several servers, two things go wrong:
+
+- **Descriptions fill the context.** The agent carries tools it never uses.
+- **Results fill it again.** The agent may need one number, but it reads the whole list.
+
+Both cost tokens. Every extra step also takes time.
+
+## What changes when tools are files?
+
+The tools move out of the prompt and into a folder. An agent that can use a shell already knows how to list, search and run files. So it looks up a tool only when it needs one.
+
+Inside toolmount: the folder sits between the agent and your servers.
+
+1. You start toolmount with a list of MCP servers. It asks each one what it offers, once.
+2. It shows the result as a read-only folder. Each tool is a file you can run.
+3. The agent runs `search` to find a tool and see how to call it.
+4. For one call, it runs the tool's file. For many calls, it sends one Python program to `run`.
+5. toolmount passes each call to the right MCP server and prints the answer.
+
+## Why does one program save so much reading?
+
+Take a question that needs two systems: which gold customers in France have an open support ticket?
+
+Step by step, the agent calls the customer list, then page after page of tickets, and reads all of it. With `run`, it writes one short program. The program makes the calls, joins the lists and prints only the names.
+
+The same question, two ways. Both make four tool calls. Only the amount the agent reads is different.
+
+In our example the program made four tool calls. Their results were 26,528 bytes together. The agent saw 95 bytes.
+
+A smaller program looks like this. It adds up the paid orders on the first page of the list:
+
+```sh
+./run <<'END'
+orders = tools.list_orders(status="paid")["items"]
+full = each(lambda o: tools.get_order(id=o["id"]), orders)
+print(sum(o["total_cents"] for o in full))
+END
+```
+
+`each` makes up to eight calls at the same time and keeps the order. If a tool fails, the program gets an error with the server's message.
+
+## How do Anthropic, OpenAI and xAI handle this?
+
+All three have published ways to keep unused tools out of the context. The details differ.
+
+| Company | Find tools when needed | Many calls in one program |
+|---|---|---|
+| Anthropic | Tool search. It is on by default in Claude Code | Programmatic tool calling, in Python |
+| OpenAI | Tool search in the Responses API | Programmatic Tool Calling, in JavaScript |
+| xAI | Grok Build searches MCP tools with `search_tool` and calls them with `use_tool` | Not documented for MCP tools when we checked |
+
+**Anthropic** described the idea in November 2025 in [Code execution with MCP](https://www.anthropic.com/engineering/code-execution-with-mcp): show MCP servers as a tree of code files, and let the agent read only the files it needs. In one example, use fell from 150,000 to 2,000 tokens. The article also says that running code needs a safe place to run it, which is extra work.
+
+**OpenAI** documents [tool search](https://developers.openai.com/api/docs/guides/tools-tool-search) and [Programmatic Tool Calling](https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling). Its guide advises the program for filtering, joining and adding up results, and a direct call for a single lookup. OpenAI also published [mcpfs](https://github.com/openai/mcpfs), a demo that shows MCP servers as a file system.
+
+**xAI** uses search in [Grok Build](https://github.com/xai-org/grok-build), its coding agent. In its API, [remote MCP tools](https://docs.grok.com/developers/tools/remote-mcp) all go into the context unless you list the ones you allow.
+
+toolmount takes the folder route. It is not tied to one model: any agent with a Linux shell can use it.
+
+## What did we measure?
+
+We compared toolmount with mcpfs, the project it builds on. Both show tools as files, so this test measures our changes: a more helpful `search`, a shorter `--help` and the new `run`. It does not compare files with the usual MCP setup.
+
+There were twelve tasks and 60 made-up tools, in 336 runs with two models. A script checked every answer.
+
+| Average per task | Claude Haiku 5.5 | Claude Sonnet |
+|---|---|---|
+| Tool calls by the agent | 4.41 to 3.25 (26% fewer) | 3.29 to 2.51 (24% fewer) |
+| Tokens | 33,700 to 23,080 (32% fewer) | 21,080 to 16,720 (21% fewer) |
+| Cost in USD | 0.00191 to 0.00129 (33% lower) | 0.0168 to 0.0128 (24% lower) |
+| Right answers | All, in both versions | All, in both versions |
+
+**Read these numbers with care.** It is one made-up set of 60 tools on fast local servers, so yours will differ. Both versions got every answer right. That shows no loss on these tasks, but it is no proof of better answers.
+
+## What are the pros and cons?
+
+**Pros**
+
+- The agent looks up only the tools it needs.
+- Large results can stay in the program.
+- One program can join several MCP servers.
+- It works with normal shell commands, and your servers stay unchanged.
+
+**Cons**
+
+- It needs Linux and an agent with a shell.
+- It is a developer demo, not ready for production.
+- `run` is not a sandbox. The program has your user's rights.
+- The folder is read-only, but the tools can still change data on the servers.
+- `run` does not help every task. It did nothing for quick lookups, and with Haiku, error tasks used about 11% more tokens than our version without `run`.
+
+## When should you use it?
+
+**Use it when** your agent runs commands on Linux, you have many tools or several servers, and tasks page through lists, join sources or add things up.
+
+**Skip it when** you have a handful of tools and simple questions, you do not trust the servers, or you need a sandbox. Plain MCP is then less to set up.
+
+## How do you try it?
+
+The code, the setup steps and the full results are at [github.com/pavii-tech/toolmount](https://github.com/pavii-tech/toolmount). You need Linux with FUSE 3, Python 3.9 or newer and Rust. The repository has two small test servers, so you can try it without your own data. The command you type is `mcpfs-fusefs`.
+
+After mounting, tell your agent where the folder is, for example: "Tools are in /tmp/mytools. `/tmp/mytools/search WORD` finds them."
+
+Read next: [MCP or A2A](https://www.pavii.tech/blog/post-8/) and [why less context makes an agent better](https://www.pavii.tech/blog/ai-agent-rules-context-window/). Before you connect a server, read Buckleson's note on [MCP server security risks](https://buckleson.com/blog/mcp-server-security-risks/).
+
+## Sources
+
+Checked on 26 December 2026.
+
+- [toolmount](https://github.com/pavii-tech/toolmount), Apache-2.0. It builds on [mcpfs](https://github.com/openai/mcpfs), and [CHANGES.md](https://github.com/pavii-tech/toolmount/blob/main/CHANGES.md) lists what we changed.
+- Anthropic, [Code execution with MCP](https://www.anthropic.com/engineering/code-execution-with-mcp) and [Advanced tool use](https://www.anthropic.com/engineering/advanced-tool-use)
+- Claude Code documentation, [MCP tool search](https://code.claude.com/docs/en/mcp)
+- OpenAI, [Tool search](https://developers.openai.com/api/docs/guides/tools-tool-search) and [Programmatic Tool Calling](https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling)
+- xAI, [Grok Build source code](https://github.com/xai-org/grok-build) and [Remote MCP tools](https://docs.grok.com/developers/tools/remote-mcp)
+
+Q: Does toolmount replace MCP?
+A: No. Your MCP servers stay as they are. toolmount connects to them and shows their tools as files, so an agent with a shell can use them.
+
+Q: Does it make answers better?
+A: We have no proof of that. In our test every answer was right in both versions. The agent needed fewer calls and fewer tokens to get there.
+
+Q: Is it ready for production?
+A: No. It is a developer demo. Connect only MCP servers you trust, and remember that the run command is not a sandbox.
+
+Q: Does it work on Windows or macOS?
+A: It mounts a folder with FUSE 3, so it needs Linux. We tested on Debian 13 with Python 3.13.
+
+---
+
 ## How Do You Optimize Inference for a Custom Model in Your Own Cloud?
 
 URL: https://www.pavii.tech/blog/optimized-inference-in-your-own-cloud/
@@ -2082,6 +2221,8 @@ The [Lost in the Middle study](https://arxiv.org/abs/2307.03172) measured the fi
 
 For example: instead of pasting a 3,000-line log and asking why the build failed, give the failing step, the error lines and the file that changed.
 
+ Does your agent use many MCP tools? [toolmount](https://github.com/pavii-tech/toolmount), our open-source tool for Linux, shows them as files, so the agent looks up only the ones it needs.
+
 ## How do you know the shorter context is better?
 
 Run the same tasks with both and compare success, tokens and time. Cutting too much also fails: the agent then guesses, or searches for the same thing again. An [agent harness with evals](https://www.pavii.tech/blog/post-2/) makes this comparison repeatable.
@@ -2365,6 +2506,8 @@ The [documentation on server concepts](https://modelcontextprotocol.io/docs/lear
 ## What happens in one tool call?
 
 An example. A person asks, "Which orders are late?" The application has asked the server for its list of tools. The model picks a search tool and fills in the inputs. The application may ask the person to approve. The server runs the query and returns the result, and the model writes the answer from it.
+
+ With many tools, try [toolmount](https://github.com/pavii-tech/toolmount). It is our open-source developer demo for Linux that lets an agent search MCP tools as files and join many calls in one program.
 
 ## Why do companies care?
 
