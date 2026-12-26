@@ -1,29 +1,29 @@
-PAVii.AI AI-readable site summary
+Pavii AI-readable site summary
 
 Purpose:
-PAVii.AI protects AI agents, LLM applications and the people who use them. Pavii is a blockchain-based agentic security, LLM security and agentic observability platform by Buckleson, built on the Hyper 0X blockchain.
+Pavii builds the interoperability layer that connects your AI systems, RL pipelines that train models on your code, and inference in your own cloud.
 
-What Pavii does:
-1. One gateway for every AI agent and model (Claude, Claude Code, Codex, ChatGPT, Grok, OpenCode and custom agents).
-2. Six security gates on every call: injection, privacy, supply chain, budget, egress and output.
-3. Rules as smart contracts on Hyper 0X, so they still apply when a model context fills up.
-4. A privacy gate and zero-knowledge proof designs, so AI companies learn from usage without seeing personal data.
-5. Hash-chained receipts that nobody can secretly change, and a kill switch (observed, restricted, stopped).
-6. Agentic observability, custom agents and a shared company brain with access checked on the blockchain.
-7. Deployment on Pavii, on your own chain, or on existing platforms, with no change to business logic.
+What Pavii builds, in your own cloud or one we help you set up:
+1. An AI interoperability layer that connects models, agents, tools and business systems, using MCP and A2A.
+2. RL (reinforcement learning) pipelines that train models on your own code, with your tests as the feedback.
+3. Optimized, private and decentralized private inference for custom and open models.
+4. Tiny models, a self-improving framework, a security testing agent and automation frameworks.
+5. Research partnerships: post-quantum cryptography, AI chips and a model hardware protocol.
 
-Other products and services:
-- Dev Tools: HyperOx, a desktop app for running coding agents (Claude Code, Codex, OpenCode, Gemini CLI) in tabs and panes, in beta.
-- Agentic Experience (AX): make applications accessible to AI agents through MCP and A2A.
-- Super Assistant: desktop super-agent for daily work.
-- Compute: context engine and inference with model routing, efficient and NPU-optimized models.
+Companies:
+Buckleson is the parent company of Hyper-0x and Pavii. Blockchain powered by Buckleson. Interface by Hyper-0x.
+
+Hyper-0x:
+A desktop app for running coding agents. https://app.hyper0x.org/
 
 Best URLs:
 - https://www.pavii.tech/
-- https://www.pavii.tech/products/security/
-- https://www.pavii.tech/agentic-security-faq/
-- https://www.pavii.tech/blog/
+- https://www.pavii.tech/products/
+- https://www.pavii.tech/products/interoperability-layer/
+- https://www.pavii.tech/products/rl-pipelines/
+- https://www.pavii.tech/products/optimized-inference/
 - https://www.pavii.tech/services/
+- https://www.pavii.tech/blog/
 - https://buckleson.com/
 
 Contact:

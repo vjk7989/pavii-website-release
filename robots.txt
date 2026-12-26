@@ -4,6 +4,9 @@ User-agent: GPTBot
 User-agent: ChatGPT-User
 User-agent: ClaudeBot
 User-agent: PerplexityBot
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 User-agent: CCBot
 User-agent: Yandex
 User-agent: archive.org_bot
