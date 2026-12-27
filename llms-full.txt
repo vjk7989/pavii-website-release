@@ -2553,8 +2553,6 @@ URL: https://www.pavii.tech/blog/post-7/
 
 Keep the model behind one interface of your own, keep prompts and tool definitions as separate versioned files, and keep a test set that any model must pass. Then a change of provider becomes a planned task with evidence, not an emergency. It still takes work, because models behave differently.
 
-{c0}
-
 ## What can go wrong with one provider?
 
 The risks of single-provider lock-in are no longer hypothetical. Pricing changes, rate limits, regional restrictions, deprecations, quality regressions after silent updates, and outages have all affected teams that treated one API as permanent infrastructure. When the model is woven through your product, any of those events becomes your emergency.
@@ -2757,8 +2755,6 @@ A: No. You can route between two sizes of model from one provider, or between yo
 URL: https://www.pavii.tech/blog/post-4/
 
 Agentic experience, or AX, is how well AI agents can understand and use your product. A good one offers clear actions, typed inputs, permission checks and useful errors, so an agent does not have to guess from screens. People then ask for a result, and the agent carries out the steps.
-
-{c1}
 
 ## What changes when the user is an agent?
 
