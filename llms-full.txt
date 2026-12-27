@@ -105,7 +105,7 @@ Compute gives your AI systems memory, model routing and inference in your own cl
 
 - Better Results: Gives models the right context and picks the right inference method, so answers improve.
 
-- Access checks: The company brain keeps context safe with access checks on the blockchain.
+- Access checks: The company brain keeps context safe with access checks.
 
 - Best For: AI products, agent systems, internal assistants and businesses that need longer context and practical model choice.
 
@@ -141,7 +141,7 @@ Hyper-0x puts your coding agents, terminals, files and git changes in one window
 
 - Mods: The interface is scriptable. Extend it with JavaScript mods.
 
-- Account: Sign in with Google, GitHub or email for account features. Profile lists Token saving, Observability engine, Blockchain security for PII masking, and Phone and Telegram pairing (through Remote). Requires Windows 10/11 x64, macOS on Apple Silicon, or Linux x86_64/aarch64.
+- Account: Sign in with Google, GitHub or email for account features. Profile lists Token saving, Observability engine, PII masking, and Phone and Telegram pairing (through Remote). Requires Windows 10/11 x64, macOS on Apple Silicon, or Linux x86_64/aarch64.
 
 ---
 
@@ -976,7 +976,7 @@ Compute gives models the right context. It also picks the right inference method
 
 ## Access checks
 
-The company brain keeps context safe, because access is checked on the blockchain before a read.
+The company brain keeps context safe, because access is checked before each read.
 
 ---
 
@@ -2318,7 +2318,7 @@ Privacy gates also have limits. A gate can miss an identifier it has never seen,
 
 Keep a record of each call that passed the gate. Store fingerprints and the decisions of the gate, not the personal data. A customer or a regulator can then check what was sent and under which rule. A call that went around the gate leaves no record.
 
-For a record that other companies must trust, read Buckleson on [blockchain audit trails](https://buckleson.com/blog/proof-of-execution-ai/). For a related idea in banking, read its post on [how to verify customers without sharing data](https://buckleson.com/blog/verify-customers-without-sharing-data/).
+For a record that other companies must trust, read Buckleson on [audit trails](https://buckleson.com/blog/proof-of-execution-ai/). For a related idea in banking, read its post on [how to verify customers without sharing data](https://buckleson.com/blog/verify-customers-without-sharing-data/).
 
 ## Where does this fit at Pavii?
 
