@@ -10,8 +10,8 @@ What Pavii builds, in your own cloud or one we help you set up:
 4. Tiny models, a self-improving framework, a security testing agent and automation frameworks.
 5. Research partnerships: post-quantum cryptography, AI chips and a model hardware protocol.
 
-Companies:
-Buckleson is the parent company of Hyper-0x and Pavii. Blockchain powered by Buckleson. Interface by Hyper-0x.
+Related sites:
+Blockchain powered by Buckleson. Interface by Hyper-0x.
 
 Hyper-0x:
 A desktop app for running coding agents. https://app.hyper0x.org/

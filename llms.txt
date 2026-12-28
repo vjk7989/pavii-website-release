@@ -4,7 +4,7 @@
 
 Pavii works in your own cloud, or one we help you set up.
 
-Buckleson is the parent company of Hyper-0x and Pavii. Blockchain powered by [Buckleson](https://buckleson.com/). Interface by [Hyper-0x](https://app.hyper0x.org/).
+Blockchain powered by [Buckleson](https://buckleson.com/). Interface by [Hyper-0x](https://app.hyper0x.org/).
 
 ## Main pages
 
@@ -63,7 +63,7 @@ Buckleson is the parent company of Hyper-0x and Pavii. Blockchain powered by [Bu
 - [About](https://www.pavii.tech/about/)
 - [Hyper-0x docs](https://app.hyper0x.org/docs/)
 - [Full text](https://www.pavii.tech/llms-full.txt): the text of the product pages, docs, FAQs, articles and insights.
-- [Buckleson](https://buckleson.com/): the parent company of Hyper-0x and Pavii.
+- [Buckleson](https://buckleson.com/): blockchain and agent security.
 - Book a call: https://cal.com/buckleson-group/30min
 
 ## Business details
