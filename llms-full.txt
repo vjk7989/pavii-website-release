@@ -1,11 +1,14 @@
 # Pavii.tech
 
-Pavii builds the interoperability layer that connects your AI systems, RL pipelines that train models on your code, and inference in your own cloud.
+Pavii builds an interpretability layer that shows why your AI model gave its answer, RL pipelines that train it on your code, and inference in your own cloud.
 
 URL: https://www.pavii.tech/
 
-Q: What is an AI interoperability layer?
-A: An AI interoperability layer is one place where different models, agents, tools and systems can work together.
+Q: What is an AI interpretability layer?
+A: It shows why a model gave its answer: which inputs mattered and which steps it took. It gives you evidence, not a full reading of the model's thoughts.
+
+Q: Is interpretability the same as interoperability?
+A: No. Interpretability means finding out why a model gave an answer. Interoperability means that different systems work together. We build both.
 
 Q: What is an RL pipeline?
 A: RL, or reinforcement learning, is training with feedback: good results are rewarded. An RL pipeline turns your tests, reviews and real use into that feedback and trains new versions of a model.
@@ -29,7 +32,7 @@ Q: Who may use the security testing agent?
 A: Only for systems you own, or have written permission to test.
 
 Q: What is Pavii?
-A: Pavii is an AI company. We build AI interoperability layers, RL pipelines and inference that run in your own cloud.
+A: Pavii is an AI company. We build AI interpretability layers, RL pipelines and inference that run in your own cloud.
 
 ---
 
@@ -179,48 +182,62 @@ Super Assistant helps you finish daily tasks from one place. It reads your goal,
 
 ---
 
-## Interoperability layer
+## Interpretability layer
 
-URL: https://www.pavii.tech/products/interoperability-layer/
+URL: https://www.pavii.tech/products/interpretability-layer/
 
-One layer for your models, agents and tools
+See why your model gave that answer
 
-An AI interoperability layer is one place where different models, agents, tools and business systems can work together. Each part connects to the layer once, instead of to every other part. You can then change a model or add a tool without rebuilding the rest. Pavii builds this layer in your own cloud.
+An AI interpretability layer shows why a model answered the way it did: which inputs mattered, and which steps it took. It then tests that explanation, because a model's own words are not proof. We build an interpretability layer for your model, in your own cloud.
 
-1. List what must work together: models, agents, tools, data.
+1. Record: we keep the question, the sources and each step in your cloud.
 
-2. Connect tools and data through MCP, the Model Context Protocol, an open standard for giving AI access to tools.
+2. Measure: we remove or change one input at a time and see how the answer changes.
 
-3. Let agents hand work to each other through A2A, the Agent2Agent protocol.
+3. Test: we check the explanation on more questions, not only on one.
 
-4. Set who may use what, and keep a record of every call.
+4. Learn: what you find becomes a new test, or feedback for training.
+
+### What you see
+
+- What it read: The files, lines or records that mattered most for this answer.
+
+- What it did: Each step in order: search, tool call, check, answer.
+
+- What changes the answer: What happens when one input is taken away.
+
+- Two versions side by side: The same question for the old and the new model.
+
+### What it cannot do
+
+It gives you evidence about an answer. It is not a full reading of a model's thoughts. The reasons a model writes down can leave out what really influenced it, so we test an explanation before you rely on it.
 
 ### What you get
 
-- One connection per system.
+- A view of inputs and steps for each answer.
 
-- Freedom to change models.
+- Tests for the explanations.
 
-- One place for access rules and records.
+- Records that stay in your cloud.
 
-- Documentation your team can work with.
+- Findings you can use in training.
 
 ### What we need from you
 
-- A list of your systems.
+- One model or agent, and a task it does often.
 
-- Someone who knows their access rules.
+- Example questions with answers you trust.
 
 - A cloud account, or we help you set one up.
 
-Q: Is it the same as an API gateway?
-A: No. A gateway passes requests on. The layer also knows which models, agents and tools exist, what they can do and who may use them.
+Q: Is it the same as interoperability?
+A: No. Interoperability means that different systems work together. Interpretability means finding out why a model gave an answer.
 
-Q: Do we have to replace our systems?
-A: No. Existing systems connect to the layer.
+Q: Can we not just ask the model why?
+A: You can, but its answer is not proof. Research on reasoning models found that they often do not mention what influenced them. That is why we also change the inputs and look at the result.
 
-Q: Which models can we use?
-A: Open models, models you trained, and models from providers you have a contract with.
+Q: Does it work with a model we reach through an API?
+A: Yes, for inputs, steps and removal tests. Looking inside the model itself needs an open model that you run.
 
 Q: Where does it run?
 A: In your own cloud.
@@ -231,9 +248,9 @@ A: In your own cloud.
 
 URL: https://www.pavii.tech/products/rl-pipelines/
 
-RL pipelines on your own code
+RL pipelines for your code and your tasks
 
-An RL pipeline trains a model with feedback, again and again. RL means reinforcement learning: good results are rewarded, so the model produces more of them. For code, the feedback comes from your own tests and reviews. Pavii builds the whole pipeline, from your codebase to a tested model, in your own cloud.
+We build pipelines that train a model on your codebase, so it understands your code and helps you fix bugs faster. It can be a new model, or a better version of the one you have. We also build custom RL pipelines for automations and other tasks. RL means reinforcement learning: the model learns from feedback, and good results are rewarded.
 
 1. Tasks: we turn real work from your codebase, such as fixed bugs, into exercises.
 
@@ -257,6 +274,14 @@ An RL pipeline trains a model with feedback, again and again. RL means reinforce
 
 - You depend less on ever bigger models: A small model that knows your work can take everyday tasks; the big one is kept for rare, hard ones.
 
+### Pipelines for other tasks
+
+- Automations: A model practises a repeated task and gets feedback on each result.
+
+- Your requirements: You decide what a good result is. We turn that into checks.
+
+- New or improved: We train a new model, or improve the one you use.
+
 ### When it does not help
 
 Few or no tests, very little code, or a task that a normal prompt already solves well. We say so on the first call.
@@ -273,7 +298,7 @@ Few or no tests, very little code, or a task that a normal prompt already solves
 
 ### What we need from you
 
-- Access to the repositories you choose.
+- Access to the repositories you choose, or examples of the task.
 
 - Tests that run by themselves, or time to write them with us.
 
@@ -439,6 +464,57 @@ A: It can be, because the machines pass data to each other. We measure that befo
 
 Q: What keeps it private?
 A: It runs on machines you choose, with access rules for each machine and link. We agree the exact design with you.
+
+---
+
+## Interoperability layer
+
+URL: https://www.pavii.tech/products/interoperability-layer/
+
+One layer for your models, agents and tools
+
+An AI interoperability layer is one place where different models, agents, tools and business systems can work together. Each part connects to the layer once, instead of to every other part. You can then change a model or add a tool without rebuilding the rest. Pavii builds this layer in your own cloud.
+
+1. List what must work together: models, agents, tools, data.
+
+2. Connect tools and data through MCP, the Model Context Protocol, an open standard for giving AI access to tools.
+
+3. Let agents hand work to each other through A2A, the Agent2Agent protocol.
+
+4. Set who may use what, and keep a record of every call.
+
+### What you get
+
+- One connection per system.
+
+- Freedom to change models.
+
+- One place for access rules and records.
+
+- Documentation your team can work with.
+
+### What we need from you
+
+- A list of your systems.
+
+- Someone who knows their access rules.
+
+- A cloud account, or we help you set one up.
+
+Q: Is it the same as an API gateway?
+A: No. A gateway passes requests on. The layer also knows which models, agents and tools exist, what they can do and who may use them.
+
+Q: Do we have to replace our systems?
+A: No. Existing systems connect to the layer.
+
+Q: Which models can we use?
+A: Open models, models you trained, and models from providers you have a contract with.
+
+Q: Where does it run?
+A: In your own cloud.
+
+Q: Is it the same as interpretability?
+A: No. Interoperability means that your systems work together. Interpretability means finding out why a model gave an answer.
 
 ---
 

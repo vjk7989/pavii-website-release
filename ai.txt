@@ -1,14 +1,15 @@
 Pavii AI-readable site summary
 
 Purpose:
-Pavii builds the interoperability layer that connects your AI systems, RL pipelines that train models on your code, and inference in your own cloud.
+Pavii builds an interpretability layer that shows why your AI model gave its answer, RL pipelines that train it on your code, and inference in your own cloud.
 
 What Pavii builds, in your own cloud or one we help you set up:
-1. An AI interoperability layer that connects models, agents, tools and business systems, using MCP and A2A.
+1. An AI interpretability layer: it shows which inputs and steps led to a model's answer.
 2. RL (reinforcement learning) pipelines that train models on your own code, with your tests as the feedback.
 3. Optimized, private and decentralized private inference for custom and open models.
 4. Tiny models, a self-improving framework, a security testing agent and automation frameworks.
-5. Research partnerships: post-quantum cryptography, AI chips and a model hardware protocol.
+5. Connecting your systems: an interoperability layer for models, agents, tools and business systems, using MCP and A2A.
+6. Research partnerships: post-quantum cryptography, AI chips and a model hardware protocol.
 
 Related sites:
 Blockchain powered by Buckleson. Interface by Hyper-0x.
@@ -19,9 +20,10 @@ A desktop app for running coding agents. https://app.hyper0x.org/
 Best URLs:
 - https://www.pavii.tech/
 - https://www.pavii.tech/products/
-- https://www.pavii.tech/products/interoperability-layer/
+- https://www.pavii.tech/products/interpretability-layer/
 - https://www.pavii.tech/products/rl-pipelines/
 - https://www.pavii.tech/products/optimized-inference/
+- https://www.pavii.tech/products/interoperability-layer/
 - https://www.pavii.tech/services/
 - https://www.pavii.tech/blog/
 - https://buckleson.com/

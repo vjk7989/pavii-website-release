@@ -1,6 +1,6 @@
 # Pavii.tech
 
-> Pavii builds the interoperability layer that connects your AI systems, RL pipelines that train models on your code, and inference in your own cloud.
+> Pavii builds an interpretability layer that shows why your AI model gave its answer, RL pipelines that train it on your code, and inference in your own cloud.
 
 Pavii works in your own cloud, or one we help you set up.
 
@@ -11,11 +11,12 @@ Blockchain powered by [Buckleson](https://buckleson.com/). Interface by [Hyper-0
 - [Home](https://www.pavii.tech/)
 - [Products](https://www.pavii.tech/products/)
 - [Services](https://www.pavii.tech/services/)
-- [Interoperability layer](https://www.pavii.tech/products/interoperability-layer/): An AI interoperability layer lets your models, agents, tools and systems work together in your own cloud. See how Pavii builds it with MCP and A2A.
-- [RL pipelines](https://www.pavii.tech/products/rl-pipelines/): RL pipelines train a model with feedback from your own tests and reviews. See the steps, what you need, and why training on your own codebase helps.
+- [Interpretability layer](https://www.pavii.tech/products/interpretability-layer/): An AI interpretability layer shows which inputs and steps led to a model's answer, and tests that explanation. See how Pavii builds it in your own cloud.
+- [RL pipelines](https://www.pavii.tech/products/rl-pipelines/): RL pipelines that train a model on your codebase, so it helps you fix bugs faster. Custom RL pipelines for automations and other tasks, in your own cloud.
 - [Optimized inference](https://www.pavii.tech/products/optimized-inference/): Optimized inference for custom models: routing, scaling and monitoring tuned to your model and workflow, running in your own cloud. See how it works.
 - [Private inference](https://www.pavii.tech/products/private-inference/): We build private inference for your own models inside your own cloud, so prompts, data and model stay there. See the steps and what we need.
 - [Decentralized private inference](https://www.pavii.tech/products/decentralized-private-inference/): We build inference spread over several machines you choose, so no single machine has to hold everything. The exact design is agreed with you.
+- [Interoperability layer](https://www.pavii.tech/products/interoperability-layer/): An AI interoperability layer lets your models, agents, tools and systems work together in your own cloud. See how Pavii builds it with MCP and A2A.
 - [Tiny models](https://www.pavii.tech/products/tiny-models/): Tiny models are small language models trained on your own code for a few clear tasks. Learn when a small model fits and when a big one is better.
 - [Self-improving framework](https://www.pavii.tech/products/self-improving-framework/): A framework where a big model plans and a tiny model learns from what you type and correct. See how the agent, the harness and the model work together.
 - [Security testing agent](https://www.pavii.tech/products/security-testing-agent/): An AI agent that tests systems you own, reports weak points with proof and helps fix the code. Only with written permission, inside limits you set.
