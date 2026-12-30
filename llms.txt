@@ -1,8 +1,12 @@
 # Pavii.tech
 
-> Pavii builds an interpretability layer that shows why your AI model gave its answer, RL pipelines that train it on your code, and inference in your own cloud.
+> Pavii builds an interpretability layer that shows why your AI model gave its answer, with custom RL pipelines for your codebase and inference built for it.
 
 Pavii works in your own cloud, or one we help you set up.
+
+Who it is for: companies that want to understand, train and run their own AI models.
+
+Who owns the result: you do, your code, your data and your model. A model stays within the licence of the open model it starts from.
 
 Blockchain powered by [Buckleson](https://buckleson.com/). Interface by [Hyper-0x](https://app.hyper0x.org/).
 
@@ -13,7 +17,7 @@ Blockchain powered by [Buckleson](https://buckleson.com/). Interface by [Hyper-0
 - [Services](https://www.pavii.tech/services/)
 - [Interpretability layer](https://www.pavii.tech/products/interpretability-layer/): An AI interpretability layer shows which inputs and steps led to a model's answer, and tests that explanation. See how Pavii builds it in your own cloud.
 - [RL pipelines](https://www.pavii.tech/products/rl-pipelines/): RL pipelines that train a model on your codebase, so it helps you fix bugs faster. Custom RL pipelines for automations and other tasks, in your own cloud.
-- [Optimized inference](https://www.pavii.tech/products/optimized-inference/): Optimized inference for custom models: routing, scaling and monitoring tuned to your model and workflow, running in your own cloud. See how it works.
+- [Optimized inference](https://www.pavii.tech/products/optimized-inference/): Optimized inference for custom models: routing, scaling and monitoring fitted to your requirements, running in your own cloud. See how it works.
 - [Private inference](https://www.pavii.tech/products/private-inference/): We build private inference for your own models inside your own cloud, so prompts, data and model stay there. See the steps and what we need.
 - [Decentralized private inference](https://www.pavii.tech/products/decentralized-private-inference/): We build inference spread over several machines you choose, so no single machine has to hold everything. The exact design is agreed with you.
 - [Interoperability layer](https://www.pavii.tech/products/interoperability-layer/): An AI interoperability layer lets your models, agents, tools and systems work together in your own cloud. See how Pavii builds it with MCP and A2A.
@@ -35,6 +39,10 @@ Blockchain powered by [Buckleson](https://buckleson.com/). Interface by [Hyper-0
 
 ## Articles
 
+- [Applied Compute and Simplismart Alternatives: Who Trains, Serves and Explains Your Model?](https://www.pavii.tech/blog/applied-compute-alternatives/): Applied Compute and Simplismart alternatives compared on training, inference, where it runs and explanation. Written by Pavii, checked 30 December 2026.
+- [What Did Training Change? How to Compare a Model Before and After](https://www.pavii.tech/blog/compare-model-before-and-after-training/): Ask both versions the same questions, sort answers into better, worse and same, then test why they changed. A method with limits and signs of cheating.
+- [How Do You Turn Your Git History Into RL Training Tasks?](https://www.pavii.tech/blog/git-history-to-rl-training-tasks/): How to turn merged fixes into RL training tasks: pick commits, check the test fails before and passes after, remove secrets and copies, split by date.
+- [Why Did Your Model Give That Answer? How to Find Out and Test It](https://www.pavii.tech/blog/why-did-your-model-give-that-answer/): Remove one input, ask again and compare. A plain method to find which input caused an LLM answer, with runnable Python, its limits and what needs an open model.
 - [What Is an AI Interoperability Layer, and When Do You Need One?](https://www.pavii.tech/blog/ai-interoperability-layer/): One place where models, agents, tools and systems work together. Its parts, MCP and A2A, how it differs from a gateway, first steps and when to skip it.
 - [What Is an AI Pentesting Agent, and What Can It Test?](https://www.pavii.tech/blog/ai-pentesting-agent/): An AI pentesting agent uses a language model to test systems for weak points. What it can do, what research shows, its limits and why written permission comes first.
 - [Fine-Tuning or RAG: Which One Should You Use When?](https://www.pavii.tech/blog/fine-tuning-or-rag/): Use RAG for facts that change and fine-tuning for behavior that must stay the same. How to choose, when to combine them and whether fine-tuning is still worth it.

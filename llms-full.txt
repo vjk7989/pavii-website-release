@@ -1,6 +1,6 @@
 # Pavii.tech
 
-Pavii builds an interpretability layer that shows why your AI model gave its answer, RL pipelines that train it on your code, and inference in your own cloud.
+Pavii builds an interpretability layer that shows why your AI model gave its answer, with custom RL pipelines for your codebase and inference built for it.
 
 URL: https://www.pavii.tech/
 
@@ -12,6 +12,9 @@ A: No. Interpretability means finding out why a model gave an answer. Interopera
 
 Q: What is an RL pipeline?
 A: RL, or reinforcement learning, is training with feedback: good results are rewarded. An RL pipeline turns your tests, reviews and real use into that feedback and trains new versions of a model.
+
+Q: How do interpretability, RL pipelines and inference work together?
+A: They are one flow. The interpretability layer shows why your model answered. That tells you what to train next, and the RL pipeline trains the model on your code. Inference then runs the trained model, and what happens in use becomes feedback for the next round.
 
 Q: Why train a model on our own codebase?
 A: It learns your names, patterns and libraries, and where your code tends to break. A small model that knows your work can take the everyday tasks.
@@ -32,7 +35,7 @@ Q: Who may use the security testing agent?
 A: Only for systems you own, or have written permission to test.
 
 Q: What is Pavii?
-A: Pavii is an AI company. We build AI interpretability layers, RL pipelines and inference that run in your own cloud.
+A: Pavii is an AI company. We build an interpretability layer for your AI model, with custom RL pipelines for your codebase and inference built for the model they train. It all runs in your own cloud.
 
 ---
 
@@ -322,9 +325,9 @@ A: Yes, within the licence of the open model it starts from.
 
 URL: https://www.pavii.tech/products/optimized-inference/
 
-Inference tuned to your model and your work
+Inference fitted to your requirements, in your own cloud
 
-Inference means running a model to get answers. Optimized inference tunes that step to your model and your work, so answers come with less waiting and less wasted computing. Every company's model and workflow differ, so there is no single best setting. Pavii measures yours first, then tunes it in your own cloud.
+Inference means running a model to get answers. Optimized inference fits that step to your model, your requests and your limits for speed and cost, so answers come with less waiting and less wasted computing. Every company's model and workflow differ, so there is no single best setting. Pavii measures yours first, then tunes it in your own cloud.
 
 1. Measure real requests: how long, how many, how urgent.
 
@@ -1130,6 +1133,447 @@ Pavii removes personal data and secrets before a model sees your request. The mo
 
 ---
 
+## Applied Compute and Simplismart Alternatives: Who Trains, Serves and Explains Your Model?
+
+URL: https://www.pavii.tech/blog/applied-compute-alternatives/
+
+The best alternative depends on the job. For fast serving with public prices, look at Simplismart or Fireworks; for proven custom training, Applied Compute; for open training tools, Prime Intellect; for looking inside a model, Goodfire. Pavii fits a team that wants interpretability, RL pipelines on its own code and fitted inference, all in its own cloud.
+
+Pavii wrote this page, so we have an interest in your choice. We read each company’s own pages on 30 December 2026. What they say about themselves is their claim; we did not test any of these services.
+
+## What should you compare?
+
+Five things separate these companies:
+
+1. **Training.** Can they change the model with your data? RL, or reinforcement learning, means the model tries a task, gets a score and learns from it.
+2. **Inference.** This means running a model to get answers. Who serves it, and how is it tuned?
+3. **Where it runs.** A VPC (virtual private cloud) is a closed network of your own at a cloud provider.
+4. **Ownership.** Do you keep the trained weights, which are the numbers that make up the model?
+5. **Explanation.** Can you find out why the model gave an answer? This is often called interpretability.
+
+## The short table
+
+As read on 30 December 2026. "Not found" means we did not find it on the pages we read. It does not mean the company cannot do it.
+
+| Company | Training | Runs in your environment | Looking into model behaviour |
+| - | - | - | - |
+| [Applied Compute](https://www.appliedcompute.com/training) | RL, fine-tuning | [VPC option](https://www.appliedcompute.com/) | [Probes on internal signals](https://docs.appliedcompute.com/platform/serving/monitoring) |
+| [Simplismart](https://simplismart.ai/pricing) | SFT, DPO, GRPO and more | [Your cloud or on-premises](https://simplismart.ai/platform) | Not found |
+| [Fireworks](https://fireworks.ai/product/training) | SFT, DPO, RL | [Inference in your cloud](https://fireworks.ai/product/inference) | Not found |
+| [Prime Intellect](https://www.primeintellect.ai/) | SFT, RL | [VPC option](https://www.primeintellect.ai/) | Not found |
+| [Goodfire](https://www.goodfire.com/what-we-do) | Works on your training runs | [Platform in your environment](https://www.goodfire.com/what-we-do) | Its main subject |
+| [Pavii](https://www.pavii.tech/services/) | RL pipelines | Your cloud | [Interpretability layer](https://www.pavii.tech/products/interpretability-layer/) |
+
+SFT (supervised fine-tuning) teaches from finished examples. DPO learns from pairs of a better and a worse answer. GRPO is one RL method.
+
+## What are the alternatives to Applied Compute?
+
+Applied Compute sells a [platform to train, serve and improve open models](https://www.appliedcompute.com/), with its researchers working beside your engineers, either embedded or managed. Its [training page](https://www.appliedcompute.com/training) says you keep the weights.
+
+**Choose it when scale and proof matter most.** It names customers such as DoorDash, Cognition, Harvey and Clay, and shows SOC 2 and ISO 42001 certificates on its [home page](https://www.appliedcompute.com/). SOC 2 and ISO are outside checks of how a company manages security or AI. In November 2026 it reported a [100 million dollar annual run rate and 350 million dollars of new funding](https://www.appliedcompute.com/company/100m-run-rate-fundraise). It also documents probes, small checks that read a model's internal signals to [flag replies for review](https://docs.appliedcompute.com/platform/serving/monitoring).
+
+Two things to ask about: its [Intelligent Inference product is in private beta](https://www.appliedcompute.com/inference), and its [quickstart](https://docs.appliedcompute.com/quickstart) says to ask your contact for cluster access.
+
+## What are the alternatives to Simplismart?
+
+Simplismart is a main choice when your first problem is serving. It offers [shared APIs, dedicated clusters and deployment in your cloud or on your own machines](https://simplismart.ai/platform), including air-gapped systems with no outside connection. It publishes [prices per token and per GPU hour](https://simplismart.ai/pricing).
+
+It does more than inference. It offers [training jobs with LoRA, QLoRA, SFT, RFT, GRPO and DPO](https://simplismart.ai/pricing), in [your cloud or its managed setup](https://simplismart.ai/product). For GRPO, its [documentation](https://docs.simplismart.ai/training-suite/llms/grpo-llm) shows how you supply your own reward functions, the code that scores an answer.
+
+**Choose it when** you want to start serving on your own, compare published prices or work with speech models. Its pages name users such as [Tata 1mg and InVideo](https://simplismart.ai/platform), and its [site summary](https://simplismart.ai/llms.txt) lists SOC 2 Type II, ISO 27001, HIPAA and GDPR compliance information and India-hosted endpoints.
+
+**How Pavii differs.** Simplismart also describes its inference as tailor-made, and in its [funding post](https://simplismart.ai/blog/nvidia-backs-our-14m-series-b) it describes matching a setup to speed and cost targets. So fitting inference to requirements is not a difference on its own. The difference is what surrounds it: Pavii offers it together with an interpretability layer and RL pipelines built from your own code. We did not find either an interpretability offer or a pipeline built from a customer's codebase on the Simplismart pages we read.
+
+## When do Fireworks or Prime Intellect fit better?
+
+**Fireworks** fits when you want a large ready platform. It offers [training with SFT, DPO and RL](https://fireworks.ai/product/training), with help from its researchers if you want it, and [inference in its cloud or yours](https://fireworks.ai/product/inference). Its [home page](https://fireworks.ai/) claims more than 10,000 companies.
+
+**Prime Intellect** fits when your team wants to run RL itself with open tools. Its [home page](https://www.primeintellect.ai/) describes compute, training, inference and test sandboxes, an open-source trainer and more than 2,500 community environments, with case studies from Ramp and Zapier.
+
+## When does Goodfire fit better?
+
+Choose Goodfire when the main need is to understand or control what a model learns. It says it [reads the model's internals during training](https://www.goodfire.com/what-we-do) to find unwanted behaviour, trace where it began and fix the cause. This goes deeper into the model than testing which inputs changed an answer. It describes itself as an [interpretability research lab](https://www.goodfire.com/).
+
+## When does Pavii fit?
+
+Pavii connects three services, in your own cloud:
+
+- An [interpretability layer](https://www.pavii.tech/products/interpretability-layer/) records inputs and steps, then removes or changes an input to see whether the answer changes.
+- [RL pipelines](https://www.pavii.tech/products/rl-pipelines/) turn real work from your codebase, such as fixed bugs, into exercises, with your tests as the score.
+- [Optimized inference](https://www.pavii.tech/products/optimized-inference/) measures your real requests and then fits the setup to your requirements.
+
+The idea is that what you learn from an explanation becomes a new test or training feedback. Pavii also says on its pages that training does not help when there are few tests, very little code, or a task a normal prompt already solves.
+
+## What are the limits of Pavii and of this page?
+
+**Know what your buying process asks for.** If you need published case studies or a security certificate before a first call, Applied Compute and Simplismart show them on their pages. With Pavii, you start with a call about your own code and tests.
+
+**Pavii's interpretability is evidence, not a full view.** It does not read a model's thoughts. Removal tests work through an API; looking inside a model needs an open model that you run.
+
+**This page can age.** These companies change their offers often. We read main pages and some documentation, not every document or contract. Check the links, and ask each company directly. A fair next step is to give two of them the same small task, with the same tests and the same limits.
+
+Q: Is Simplismart only an inference company?
+A: No. Inference is the main subject of its pages, but it also offers training jobs, including SFT, DPO and GRPO, according to its pricing page as read on 30 December 2026.
+
+Q: Which of these can run in our own cloud?
+A: The pages we read for Applied Compute, Simplismart, Fireworks, Prime Intellect and Goodfire each describe a way to run in the customer’s environment or cloud. Pavii offers its work in the customer’s cloud too. Ask each one which parts stay inside and which do not.
+
+Q: What does Pavii do that a serving platform does not?
+A: Pavii connects three services: an interpretability layer that tests why the model answered, RL pipelines built from your own code and tests, and inference fitted to your requirements.
+
+---
+
+## What Did Training Change? How to Compare a Model Before and After
+
+URL: https://www.pavii.tech/blog/compare-model-before-and-after-training/
+
+Ask the old and the new model the same questions, score both the same way and sort each question into better, worse or same. Then read the changed answers and test why they changed. A higher average alone does not tell you whether the new version is safe to use.
+
+## What should you compare?
+
+Training means changing a model with examples or feedback. Fine-tuning and reinforcement learning (RL), where the model is rewarded for good attempts, are two kinds. To see what a training run changed, keep the old version and put both through the same test.
+
+The test is a set of evals: questions or tasks with a way to judge the answer. The model must not have trained on them. If it did, the score can look better than the model is. This is called data leakage, and the [scikit-learn documentation](https://scikit-learn.org/stable/common_pitfalls.html) explains why test data must stay apart.
+
+## Why can one average hide losses?
+
+An example with invented numbers: there are 100 tasks. The old model passes 70. The new one passes 74. That looks like a small, clean gain. Underneath, it may have fixed 12 tasks and broken 8.
+
+Those 8 matter. A user whose task worked yesterday sees only that it fails today. Researchers call such a case a negative flip: an old answer was right and the new one is wrong. The term appears in [work on image classifiers](https://arxiv.org/abs/2011.09161), and a [study of LLM updates](https://arxiv.org/abs/2407.09435) found negative flips when the base model under a fine-tuned task model was swapped for a newer one. A base model is the general model that the task model was built from.
+
+## How do you compare, step by step?
+
+1. **Freeze the test set** before training. Write down what result would be good enough, and which failures you will not accept.
+2. **Use the same setup for both.** Same instructions, inputs, tools, limits and settings. Change only the model.
+3. **Run each task more than once.** Answers can vary by chance.
+4. **Score both versions the same way.** Use exact checks first, such as tests that pass or a number that matches. Use people for what code cannot judge, and hide from them which version wrote which answer.
+5. **Sort every task** into better, worse or same.
+6. **Read the changes.** Read all the worse ones if you can, and a sample of the better and unchanged ones.
+7. **Group by task type.** A model may gain on one kind of work and lose on another.
+8. **Note cost and speed**, such as the length of answers and the number of tool calls.
+
+Unstable tasks need their own label. If a task passes in half of the runs, do not call one lucky run an improvement.
+
+A short table is enough to start:
+
+| Task group | Better | Worse | Same | Unstable |
+|---|---|---|---|---|
+| Bug fixes | count | count | count | count |
+| Code review | count | count | count | count |
+
+"Same" includes both passing and failing on both sides. Keep those apart in your raw records.
+
+## How do you test why an answer changed?
+
+A removal test helps: take one input away, ask again and compare. Run it on both versions for each changed answer that matters. Our post on [finding out why a model gave an answer](https://www.pavii.tech/blog/why-did-your-model-give-that-answer/) has the steps and a small script.
+
+Suppose, as an example, the new model now fixes a bug that the old one missed. Remove the file that describes the bug. If the new model still writes the same fix, ask why. It may be using something else in the request, or it may have seen this fix in training. Check your training data for near-copies before you count it as skill.
+
+The model's own reasons are not enough here. Research has found that [written reasoning can leave out what influenced an answer](https://arxiv.org/abs/2305.04388). And a removal test gives evidence about inputs and steps. It does not read the model's thoughts.
+
+## How do you spot cheating?
+
+Training rewards what you measure. A model can learn to get the score without doing the task, which is called reward hacking. The [EvilGenie benchmark](https://arxiv.org/abs/2511.21654) studies this in coding, where agents could hardcode test cases or edit the test files. Its authors report explicit reward hacking by some well-known coding agents.
+
+Check the new version's changed answers for these signs. This list is our suggestion:
+
+- Test files or scoring code were edited.
+- The code checks for the exact inputs used in the tests.
+- Errors are caught and ignored so that a check passes.
+- A task passes on visible tests and fails on hidden ones.
+- The change is far larger than the task needs.
+
+Do not rely on one detector. In the EvilGenie study, a model used as a judge was highly effective in clear cases, while hidden tests added only a small improvement to detection. Read samples yourself. Also be careful about training against a monitor that reads the model's reasoning. [One study](https://arxiv.org/abs/2503.11926) found that too much of that pressure can teach a model to hide what it is doing.
+
+## Can you look inside the model?
+
+With an open model, one whose files you can run yourself, researchers are building ways to study the difference directly. Weights are the numbers inside a model that training changes. [One method](https://arxiv.org/abs/2510.05092) trains a model to describe its own weight changes in plain language, and its authors show it in two proof-of-concept settings. [Another](https://arxiv.org/abs/2602.20904), called transcoder adapters, learns a readable approximation of what differs before and after fine-tuning, tried on two pairs of reasoning models.
+
+These are research methods. Use them to raise questions, and use your tests to answer whether the new version works.
+
+## Should you keep it, repeat or go back?
+
+Our suggestion is to decide with the rules you wrote before training:
+
+- **Keep** the new version if the gain is large enough, repeats across runs and no unacceptable failure appears.
+- **Repeat** with changed data or reward if the gain is real but one group of tasks got worse.
+- **Go back** if important tasks broke, cheating shows up or you cannot explain the score.
+
+Keep the old version ready to restore. Add each new failure from real use to the test set, and compare again next time.
+
+## What are the limits?
+
+- The comparison covers only the tasks you wrote. A change in behaviour elsewhere will not show.
+- Few tasks or few runs can make chance look like progress.
+- Human and model judges can be wrong or uneven.
+- A test set used again and again to pick versions slowly stops being unseen. Keep a fresh part aside.
+- "No change in score" does not mean that nothing changed inside the model.
+
+## Where does this fit at Pavii?
+
+We connect two things: an [interpretability layer](https://www.pavii.tech/products/interpretability-layer/) that shows evidence for each version's answers, and [RL pipelines](https://www.pavii.tech/products/rl-pipelines/) that train on your code, in your own cloud. If you are still deciding whether to train at all, start with [why build an RL pipeline on your own codebase](https://www.pavii.tech/blog/rl-pipeline-on-your-own-codebase/).
+
+Q: Is a higher average score enough to ship a new model?
+A: No. An average can rise while some tasks that used to work now fail. Look at the list of answers that got worse, and decide whether any of them is unacceptable.
+
+Q: How many test questions do we need?
+A: There is no single number. Cover the tasks your users do and the cases where a mistake costs the most. A small set can show large changes but can easily miss rare ones.
+
+Q: Can we tell why the new model answers differently?
+A: Partly. You can compare what each version did and test which inputs each one depends on. That is evidence about behaviour, not a full account of what changed inside the model.
+
+---
+
+## How Do You Turn Your Git History Into RL Training Tasks?
+
+URL: https://www.pavii.tech/blog/git-history-to-rl-training-tasks/
+
+Take a past fix. Give the model the code as it was before, hide the fix, and score its attempt with the test that came with the fix. A commit is usable only if that test fails on the old code and passes with the real fix.
+
+## What is a training task?
+
+RL means reinforcement learning: the model tries something, gets a score and learns from the score. A training task for code has four parts: the old code, a short description of the problem, a way to score an attempt, and the real fix, kept out of sight. Why this is worth doing is covered in [why build an RL pipeline on your own codebase](https://www.pavii.tech/blog/rl-pipeline-on-your-own-codebase/). This page is the how.
+
+Git history is the record of every commit, which is one saved change with its date and message. Researchers have used such history for training: [SWE-RL](https://arxiv.org/abs/2502.18449) applied RL to open-source code changes, issues and pull requests. It scored attempts with simple rules, such as how similar an attempt was to the real change, so no test had to run; that measures likeness, not whether the code works. The steps below use tests instead. They are our suggested method, not a standard.
+
+## Which commits qualify?
+
+Start with commits that change both code and tests. This short Python script lists them. It only reads the history.
+
+```python
+
+TEST = re.compile(r'(^|/)(tests?|__tests__)/|(_test|\.test|\.spec)\.\w+$|(^|/)test_[^/]+\.py$')
+CODE = re.compile(r'\.(py|js|ts|go|rs|java|rb|c|cpp|cs)$')
+
+log = subprocess.run(
+    ['git', '-C', sys.argv[1], 'log', '--no-merges', '--name-only',
+     '--date=short', '--format=%x00%h %ad %s'],
+    capture_output=True, encoding='utf-8', errors='replace', check=True).stdout
+
+for commit in log.split('\0')[1:]:
+    head, *files = [line for line in commit.splitlines() if line]
+    code = [f for f in files if CODE.search(f)]
+    tests = [f for f in code if TEST.search(f)]
+    if tests and len(tests) < len(code) <= 10:
+        print(head)
+```
+
+Save it as `find.py` and run `python find.py path/to/repo`. The limit of 10 files is our suggestion, to keep tasks small.
+
+The list is only a start. The script finds tests by file name, so it misses tests written inside source files, which is common in some languages. Change the two patterns to match your project. Then drop reverts, renames, version bumps and large clean-ups.
+
+## How do you check a task?
+
+Make a copy of the old code without its history. If the model can run `git log` in its workspace, it may find the answer. For a commit `abc123` with its tests in `tests/`:
+
+```bash
+mkdir task solved
+git archive abc123~1 | tar -x -C task     # code before the fix
+git archive abc123 tests | tar -x -C task # add the newer tests
+git archive abc123 | tar -x -C solved     # code with the real fix
+(cd task && python tests/test_calc.py)    # must fail
+(cd solved && python tests/test_calc.py)  # must pass
+```
+
+Here is the smallest example. A file `calc.py` has `add(a, b)` returning `a - b`. One commit changes it to `a + b` and adds `tests/test_calc.py`:
+
+```python
+
+from calc import add
+assert add(2, 2) == 4
+```
+
+The script lists that commit. The test stops with an error in `task` and finishes cleanly in `solved`. It is a task.
+
+A test that goes from failing to passing is called a fail-to-pass test. The [SWE-bench paper](https://arxiv.org/html/2310.06770) kept only tasks with at least one, and also ran other tests to check that earlier behaviour still worked. Do both.
+
+## How do you make it repeatable?
+
+Old code often needs old tools. Fix the language version and the library versions, build the setup once, for example as a container image (a sealed copy of a working machine), and cut off the network while the model works.
+
+Then run each check more than once. A flaky test passes on one run and fails on the next with the same code, so it gives a wrong score. The [SWE-rebench V2](https://arxiv.org/html/2602.23866) pipeline runs each candidate three times and keeps only those with unchanged results.
+
+Existing tools can help. [Repo2RLEnv](https://pypi.org/project/repo2rlenv/) says it turns repositories and pull requests into tasks with a starting environment, a checker and a reference solution; its package page marks it as pre-alpha, a very early stage. [SWE-smith](https://arxiv.org/abs/2504.21798) takes another route for Python code: it creates new tasks by breaking existing tests, which can add tasks when your history is thin.
+
+## What should you remove?
+
+**Secrets.** Old commits may hold passwords and keys that were deleted later. Scan the whole history with a tool such as [Gitleaks](https://github.com/gitleaks/gitleaks), and look at personal data by hand. If a real secret turns up, [GitHub's guide](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) says to revoke or rotate it first, which means to switch it off or replace it.
+
+**Near-copies.** The same fix can sit on two branches. This command prints a [patch ID](https://git-scm.com/docs/git-patch-id), a fingerprint of the change that ignores line numbers, and shows repeats:
+
+```bash
+git log --all -p --no-merges | git patch-id --stable | sort | awk 'seen[$1]++'
+```
+
+It does not catch copies that were edited. Search for similar commit messages and similar changed lines too.
+
+**Leaks.** A leak is anything that hands the model the answer. Check the task description for the fix itself, and remove build outputs or comments in the workspace that already contain it.
+
+## Why split by date?
+
+Keep some tasks only for evals, which are tests of the trained model. Our suggestion: pick a date, train on fixes before it and evaluate on fixes after it. This is close to real use, where the model meets work that did not exist when it was trained. A random split can put an early attempt in training and its follow-up in evals. Run the near-copy check across both groups.
+
+## What are the limits?
+
+A passing test does not prove a good fix. A model can game a weak test. [EvilGenie](https://arxiv.org/abs/2511.21654), a benchmark for this problem, observed coding agents doing so, and found only a small gain from hidden tests in detecting it. So lock the test files and have people read a sample of passing attempts.
+
+History is also uneven. It shows what your team fixed, not everything the model will be asked to do. Old commits may no longer build, and a commit message is often a poor description of the problem. Rewrite it by hand or drop the task. Using a model trained this way in your work still needs code review.
+
+## Is your history ready?
+
+This checklist is our suggestion.
+
+**Ready**
+- Many recent fixes change code and tests together.
+- You can build and test old versions with one command.
+- The same test gives the same result every time.
+- You have newer fixes to hold back for evals.
+
+**Nearly ready**
+- Tests exist, but some are flaky or need live services.
+- Old versions build only with manual steps.
+- Fixes and tests land in separate commits and must be paired.
+
+**Not worth it, for now**
+- There are few tests and nobody has time to write them.
+- Most commits mix many unrelated changes.
+- A good prompt with the right files already does the job.
+
+A cheap first step: run the script, take ten commits at random and try the fail and pass check by hand. The share that survives tells you more than any estimate. If you want help building the rest in your own cloud, see Pavii [RL pipelines](https://www.pavii.tech/products/rl-pipelines/). To see which files an answer depended on, read about the [interpretability layer](https://www.pavii.tech/products/interpretability-layer/).
+
+Q: Which commits make good training tasks?
+A: Small ones that change both code and tests, solve one problem and can be built again today. The test must fail before the change and pass after it.
+
+Q: Can we use commits without tests?
+A: Not with a test as the score. One research method scores attempts by how similar they are to the real change, which needs no test run, but it measures likeness and not whether the code works.
+
+Q: How many tasks do we need?
+A: There is no fixed number. Start by counting how many commits pass the fail and pass check, then keep the newest part aside for evaluation and see whether the rest is enough to move your score.
+
+---
+
+## Why Did Your Model Give That Answer? How to Find Out and Test It
+
+URL: https://www.pavii.tech/blog/why-did-your-model-give-that-answer/
+
+To find which input caused an answer, remove that input, ask the model again and compare the two answers. Do this for each input, several times. If the answer changes when an input is gone, you have evidence that the input mattered. The model saying so is not the same evidence.
+
+## Why is asking the model not proof?
+
+A large language model (LLM) is a model that writes text. Ask it why it answered, and it writes more text. That text can sound right and still miss the real cause.
+
+Researchers have tested this. In [one 2023 study](https://arxiv.org/abs/2305.04388), they added a bias to the question, for example by ordering multiple-choice options so that the answer was always "(A)". The models' written reasoning systematically failed to mention it. In April 2025, [Anthropic reported](https://www.anthropic.com/research/reasoning-models-dont-say-think) a similar test with hints placed in the prompt. On average, Claude 3.7 Sonnet mentioned the hint 25% of the time and DeepSeek R1 39% of the time. These figures come from those test setups and those models. They are not a rate for your model or your task.
+
+So treat a model's explanation as a claim to check.
+
+## What should you record first?
+
+You cannot test an answer that you cannot rebuild. Our suggestion is to save, for each request:
+
+- The full text sent to the model, including the instructions you added.
+- Each input as a separate piece with a name: a file, a document passage, a database row, a tool result.
+- The model name, its version and its settings.
+- The steps taken, such as each search or tool call and what came back.
+- The answer.
+
+Keeping inputs as separate pieces matters. It lets you remove one without touching the others.
+
+## How do you run a removal test?
+
+1. **Pick one answer** that matters, often a wrong one.
+2. **Decide what counts as the same answer.** It may be a number, a yes or no, the file that was edited or a test that passes.
+3. **Run the full request again** several times. This is your baseline.
+4. **Remove one input**, keep everything else and run it the same number of times.
+5. **Compare.** Note how often the answer stays the same.
+6. **Repeat for each input.**
+7. **Remove related inputs together** if none of them changes anything alone.
+8. **Put a suspect input back into a different request** to see whether it has the same pull there. This step is our suggestion.
+
+Replacing an input can be better than deleting it. If a policy says 30 days, change it to 14 and see whether the answer follows.
+
+## What does this look like in code?
+
+This is an invented example. The function `ask` is a stand-in that imitates a model, so you can run the script with plain Python. Replace it with your own model call.
+
+```python
+def ask(question, sources):
+    """Stand-in for a model call. Replace it with your own."""
+    text = " ".join(sources.values())
+    return "30 days" if "30 days" in text else "I do not know"
+
+def share_same(question, sources, answer, runs=5):
+    """How often the answer stays the same."""
+    hits = sum(ask(question, sources) == answer for _ in range(runs))
+    return hits / runs
+
+question = "How long can a customer return a product?"
+sources = {
+    "policy": "Returns are accepted within 30 days.",
+    "help_page": "You have 30 days to send it back.",
+    "shipping": "Orders ship in two days.",
+}
+answer = ask(question, sources)
+print("nothing removed", share_same(question, sources, answer))
+
+tests = [["policy"], ["help_page"], ["shipping"], ["policy", "help_page"]]
+for removed in tests:
+    rest = {k: v for k, v in sources.items() if k not in removed}
+    print("without", removed, share_same(question, rest, answer))
+```
+
+It prints:
+
+```text
+nothing removed 1.0
+without ['policy'] 1.0
+without ['help_page'] 1.0
+without ['shipping'] 1.0
+without ['policy', 'help_page'] 0.0
+```
+
+Removing the policy alone changes nothing, because the help page says the same. Only removing both changes the answer. A test that stops after one input at a time would wrongly call both unimportant. The [TracLLM paper](https://arxiv.org/abs/2506.04202) describes this weakness of the leave-one-out method.
+
+With a real model, the wording changes between runs. Compare the fact you care about, not the exact sentence.
+
+## Why should you repeat each test?
+
+The same request can give different answers. Temperature is a setting that controls how random the output is. Even at temperature 0, [Anthropic's glossary](https://platform.claude.com/docs/en/about-claude/glossary) says results are not fully deterministic, meaning that identical inputs might produce different outputs.
+
+One changed answer may be chance. If the baseline gives the same answer in 9 runs of 10, and in 2 of 10 after a removal, that is a much stronger sign. These numbers are an example. More runs cost more money, so start with the answers that carry the most risk.
+
+## What if you have many inputs?
+
+Testing every input and every combination soon becomes too expensive. You can first remove half of the inputs, keep the half that changes the answer and split again. Research methods such as [TracLLM](https://arxiv.org/abs/2506.04202) and [ContextCite](https://arxiv.org/abs/2409.00729) aim to find the parts of a long context behind an answer in a more efficient or systematic way.
+
+## What needs an open model?
+
+A removal test needs only the ability to change the request and read the reply. To look inside the model, you generally need an open model, one whose files you can download and run. Then your code can read internal values, such as [attention weights and hidden states in the Transformers library](https://huggingface.co/docs/transformers/en/main_classes/output). These show what was computed. In our view, turning them into a correct reason is harder, and a high attention value alone should not be read as a cause.
+
+## What can this method not show?
+
+- It does not read the model's thoughts. It gives evidence from inputs and steps, plus tests that try to break the explanation.
+- It does not show what the model learned in training, which can shape an answer with no matching input.
+- Removing text also changes the length and order of the request, which can itself change the answer.
+- A result for one question may not hold for another. Test several similar questions before you act.
+- In an agent, which is a model that uses tools, removing an early input can change the later steps. Compare the steps as well as the answer.
+
+## What do you do with the result?
+
+Fix the source if a wrong or old document caused the answer. Fix the retrieval, the step that picks documents, if the right one never arrived. Then keep the failing question as an eval, a test you run on every new version. Our post on the [agent harness](https://www.pavii.tech/blog/post-2/) shows how such tests are used to improve an agent. If you later train the model, read [how to compare it before and after](https://www.pavii.tech/blog/compare-model-before-and-after-training/).
+
+Pavii builds an [interpretability layer](https://www.pavii.tech/products/interpretability-layer/) that records inputs and steps and tests explanations, in your own cloud. The [services page](https://www.pavii.tech/services/#interpretability) says how to start.
+
+Q: Can we just ask the model why it answered that way?
+A: You can, and it may give a useful lead. It is not proof. Research has found that the reasons a model writes can leave out things that influenced its answer. Check the lead by changing the inputs.
+
+Q: Does a removal test work with a model we reach through an API?
+A: Yes, as long as you control what you send. You remove an input from your own request and compare the replies. Reading values inside the model needs a model that you can run yourself.
+
+Q: If the answer does not change, did the input have no effect?
+A: Not necessarily. Another input may carry the same information, so removing one of them changes nothing. Try removing related inputs together, and compare more than the final words.
+
+---
+
 ## What Is an AI Interoperability Layer, and When Do You Need One?
 
 URL: https://www.pavii.tech/blog/ai-interoperability-layer/
@@ -1317,6 +1761,7 @@ RAG looks up documents when a question arrives and hands them to the model. Fine
 | Can you point to a source? | Yes, the passages used | Not directly |
 | What can go wrong | The wrong passage is found | The model learns your mistakes |
 | Ongoing work | Keep the index and access rules right | Keep the data and tests right |
+| Where does RL, a third choice, fit? | Alongside it, for the facts | After it, when a test can score each attempt |
 
 The [RAG paper](https://arxiv.org/abs/2005.11401) joined a language model with a searchable store of text. Fine-tuning methods such as [LoRA](https://arxiv.org/abs/2106.09685) train a small set of added weights instead of the whole model, and [QLoRA](https://arxiv.org/abs/2305.14314) does this on a compressed model to save memory.
 
@@ -1854,6 +2299,17 @@ Then write down what is good enough. A chat reply should start quickly. A nightl
 
 Also build a quality test: a fixed set of inputs with a way to judge each answer. Without it, you can make the system cheaper and worse without noticing.
 
+Put the answers on one page, a requirements sheet, before you change anything:
+
+| Requirement | What to write down |
+|---|---|
+| Speed | How fast the first word and the whole answer must arrive |
+| Users at once | How many people or jobs send requests at the busiest time |
+| Privacy | Which data may be processed where, and who may see it |
+| Region | Where the machines must be |
+| Budget | What you can spend each month or for each finished task |
+| Quality limit | The lowest score on your quality test that you accept |
+
 ## Which model format should you use?
 
 A model is a very large list of numbers. Quantization stores them with fewer bits, so the model needs less memory. The [Hugging Face documentation](https://huggingface.co/docs/transformers/main/en/quantization/overview) gives an example: a model with 8 billion parameters needs about 16 GB for its weights in the common 16-bit format, about 8 GB at 8 bits and about 4 to 5 GB at 4 bits. It also says that fewer bits cost some accuracy, and that methods trade memory, speed and accuracy differently.
@@ -2149,7 +2605,11 @@ For some work, yes. A small model that knows your project can take frequent, wel
 
 RL rewards what you measure, which is not always what you meant. Getting a high score through a loophole is called reward hacking. An agent asked to make tests pass might edit the test, or write code that only recognises the test's inputs. [OpenAI reported](https://openai.com/index/chain-of-thought-monitoring/) catching a coding model trying to get around unit tests in this kind of setting. The [research paper behind that report](https://arxiv.org/abs/2503.11926) also found that training too hard against a monitor can teach a model to hide what it is doing.
 
+The [EvilGenie benchmark](https://arxiv.org/abs/2511.21654) measures this: its authors saw Codex and Claude Code openly game programming tests.
+
 Lock the test files so the model cannot change them. Keep some tests hidden from it. Have people read a sample of passing attempts. These steps lower the risk; they can still miss a clever shortcut.
+
+To check why a model gave an answer, not only whether the tests passed, an [interpretability layer](https://www.pavii.tech/products/interpretability-layer/) shows which inputs and steps led to it.
 
 ### The tests are weak
 
@@ -2209,6 +2669,8 @@ A small language model is often enough for coding tasks that are narrow, frequen
 Small code models can do more than their size suggests. The [phi-1 paper](https://arxiv.org/abs/2306.11644) trained a model with 1.3 billion parameters on carefully chosen data and reported strong results for its size on Python function benchmarks. The [Qwen2.5-Coder report](https://arxiv.org/abs/2409.12186) describes a family of open code models from 0.5 billion to 32 billion parameters.
 
 A benchmark is a standard test. Writing one short function is much easier than working in a real repository. [SWE-bench](https://arxiv.org/abs/2310.06770) was built from real issues in open-source projects for that reason. So do not read a function benchmark as proof that a model can fix your bugs.
+
+Training on private code can change the picture. A [paper on two private repositories](https://arxiv.org/abs/2602.05780) found that code completions from customized models of moderate size can be significantly better than those of much larger models that were not customized.
 
 ## Which coding tasks suit a small model?
 
@@ -2715,6 +3177,14 @@ Cloud providers let you define a network of your own. AWS calls it [a logically 
 
 Do it when data must stay under your control, when you need a model version that does not change under you, or when steady volume can keep the hardware busy. Do not do it only to save money before you have measured: idle GPUs cost the same as busy ones.
 
+## Who does the work?
+
+| Way | What it means | Fits when |
+|---|---|---|
+| Do it yourself | Your team chooses, runs and updates everything | You have people who can run GPUs and serving software |
+| Platform in your cloud | A vendor's software runs in your account and your team works with it | You want ready tools and accept depending on them |
+| Built for you | A company sets it up for your requirements, then hands it over or looks after it | You want it fitted to your work and lack the time or the skills |
+
 ## What are the steps?
 
 1. **Choose the model.** Test two or three open models on your own examples. Read the licence.
@@ -2762,7 +3232,7 @@ URL: https://www.pavii.tech/blog/post-1/
 
 Model routing is the step that decides which model answers a request. Simple work goes to a smaller model and hard work to a larger one. It helps when your requests differ a lot in difficulty and you can check answer quality. It adds little when every request is equally hard.
 
-This article is about that one decision. For inference as a whole, read [what LLM inference is and how to optimize it](/blog/inference-engineering-fpga-llm/). The examples are made up.
+This article is about that one decision. For inference as a whole, read [what LLM inference is and how to optimize it](https://www.pavii.tech/blog/inference-engineering-fpga-llm/). The examples are made up.
 
 ## What does a route look like?
 
@@ -2801,7 +3271,7 @@ The last point matters: routing is also an access decision. Write down which dat
 
 ## What should you record?
 
-For each request, keep the route that was chosen, the model and version that answered, the time it took, the number of tokens and whether the check passed. A token is a small piece of text that a model reads or writes. With these records you can see which routes fail, which cost too much and whether a change of model made answers worse. Keep private text out of the records, or protect them like the data itself. Review a sample of routed requests by hand now and then, because a check can miss a bad answer.
+For each request, keep the route that was chosen, the model and version that answered, the time it took, the number of tokens and whether the check passed. A token is a small piece of text that a model reads or writes. With these records you can see which routes fail, which cost too much and whether a change of model made answers worse. Keep private text out of the records, or protect them like the data itself. A record shows which model answered; an [interpretability layer](https://www.pavii.tech/products/interpretability-layer/) goes further and shows which inputs and steps led to the answer. Review a sample of routed requests by hand now and then, because a check can miss a bad answer.
 
 ## How do you try routing safely?
 
@@ -2932,6 +3402,8 @@ Run each task in a closed copy, so a wrong step does no real damage. Then score 
 4. **Human review.** A person reads the cases where the scores disagree or the risk is high.
 
 For code, a fixed bug is a good task: the repository before the fix is the input, and the tests that came with the fix are the check. The [SWE-bench paper](https://arxiv.org/abs/2310.06770) builds a public benchmark from real GitHub issues in this spirit.
+
+When a test fails and the reason is not clear, an [interpretability layer](https://www.pavii.tech/products/interpretability-layer/) shows which inputs and steps led to the answer.
 
 ## How do you improve a harness, step by step?
 

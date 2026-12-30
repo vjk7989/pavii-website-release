@@ -1,7 +1,7 @@
 Pavii AI-readable site summary
 
 Purpose:
-Pavii builds an interpretability layer that shows why your AI model gave its answer, RL pipelines that train it on your code, and inference in your own cloud.
+Pavii builds an interpretability layer that shows why your AI model gave its answer, with custom RL pipelines for your codebase and inference built for it.
 
 What Pavii builds, in your own cloud or one we help you set up:
 1. An AI interpretability layer: it shows which inputs and steps led to a model's answer.
